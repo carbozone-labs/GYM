@@ -1,20 +1,20 @@
 export const GYM_INFO = {
-  name: "Demo Gym",
+  name: "Integrity Gym",
   tagline: "Forge Your Strongest Self in Viman Nagar.",
   address:
-    "2nd Floor, Demo Plaza, Viman Nagar, Pune, Maharashtra 411014",
-  shortAddress: "2nd Floor, Demo Plaza, Viman Nagar, Pune",
+    "2nd Floor, above Shri Krishna Hotel, Sainik Nagar, Clover Park, Viman Nagar, Pune, Maharashtra 411014",
+  shortAddress: "2nd Floor, above Shri Krishna Hotel, Viman Nagar, Pune",
   timings: "Monday – Saturday: 6:00 AM – 10:00 PM | Sunday: Closed",
   timingsShort: "6 AM – 10 PM Mon–Sat",
-  phoneDisplay: "+91 98765 43210",
-  phoneAlt: "Demo Contact",
-  whatsappNumber: "919876543210",
-  whatsappUrl: "https://wa.me/919876543210",
+  phoneDisplay: "+91 80071 70068",
+  phoneAlt: "080071 70068",
+  whatsappNumber: "918007170068",
+  whatsappUrl: "https://wa.me/918007170068",
   rating: "4.9",
   reviewCount: "508+",
   activeMembers: "500+",
   mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Viman+Nagar+Pune+Maharashtra+411014",
+    "https://www.google.com/maps/search/?api=1&query=Integrity+Gym+Sainik+Nagar+Clover+Park+Viman+Nagar+Pune+411014",
 };
 
 export interface ProgramItem {
@@ -124,7 +124,7 @@ export const TRANSFORMATIONS: TransformationItem[] = [
     duration: "12 Weeks",
     result: "+4 kg Lean Muscle • 2x Squat",
     quote:
-      "I was intimidated by free weights before joining Demo Gym. Trainers taught me proper deadlift and squat mechanics from day one.",
+      "I was intimidated by free weights before joining Integrity. Trainers taught me proper deadlift and squat mechanics from day one.",
     program: "Personal Training (1-on-1)",
     image:
       "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80",
@@ -135,7 +135,7 @@ export const TRANSFORMATIONS: TransformationItem[] = [
     duration: "20 Weeks",
     result: "-18 kg • Pain-Free Lower Back",
     quote:
-      "Cleanest gym in Viman Nagar. No ego lifting, zero clutter, and coaches who actually care whether you show up.",
+      "Cleanest gym in Clover Park. No ego lifting, zero clutter, and coaches who actually care whether you show up.",
     program: "Strength & Hypertrophy",
     image:
       "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=800&q=80",
@@ -227,7 +227,7 @@ export const GOOGLE_REVIEWS: ReviewItem[] = [
     badge: "Local Guide • 42 reviews",
     rating: 5,
     timeAgo: "2 weeks ago",
-    text: "Hands down the best strength gym in Viman Nagar. Equipment is always racked, super clean floor, and the trainers actually correct your posture instead of just standing around. Right at Demo Plaza so super easy to spot.",
+    text: "Hands down the best strength gym in Viman Nagar. Equipment is always racked, super clean floor, and the trainers actually correct your posture instead of just standing around. Right above Shri Krishna Hotel so super easy to spot.",
   },
   {
     id: "r2",
@@ -251,7 +251,7 @@ export const GOOGLE_REVIEWS: ReviewItem[] = [
     badge: "Local Guide • 31 reviews",
     rating: 5,
     timeAgo: "1 month ago",
-    text: "Spotless washrooms, well-maintained cardio machines, and very supportive staff. I train at 6:30 AM before work in Viman Nagar and the morning energy here sets the tone for my whole day.",
+    text: "Spotless washrooms, well-maintained cardio machines, and very supportive staff. I train at 6:30 AM before work in Clover Park and the morning energy here sets the tone for my whole day.",
   },
   {
     id: "r5",
@@ -259,6 +259,6 @@ export const GOOGLE_REVIEWS: ReviewItem[] = [
     badge: "15 reviews",
     rating: 5,
     timeAgo: "2 months ago",
-    text: "Tried 3 gyms around Viman Nagar before signing up at Demo Gym. The community, trainer knowledge, and hygiene standards are unmatched in this area.",
+    text: "Tried 3 gyms around Sainik Nagar before signing up at Integrity Gym. The community, trainer knowledge, and hygiene standards are unmatched in this area.",
   },
 ];

@@ -27,7 +27,7 @@ export default function LocationFooter() {
   };
 
   const tourWhatsapp = encodeURIComponent(
-    `Hi Demo Gym! I just booked a Free Tour:\n• Name: ${name}\n• Phone: ${phone}\n• Preferred Time: ${visitTime}\nLooking forward to visiting Demo Plaza, Viman Nagar!`
+    `Hi Integrity Gym! I just booked a Free Tour:\n• Name: ${name}\n• Phone: ${phone}\n• Preferred Time: ${visitTime}\nLooking forward to visiting above Shri Krishna Hotel!`
   );
 
   return (
@@ -39,7 +39,7 @@ export default function LocationFooter() {
         <RevealOnScroll>
           <div className="mb-12">
             <span className="inline-block text-xs font-bold uppercase tracking-[0.25em] text-[#C6FF00] mb-3">
-              Visit Demo Gym
+              Visit Integrity Gym
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-bold uppercase tracking-tight text-white">
               Train In <span className="text-[#C6FF00]">Viman Nagar</span>
@@ -91,10 +91,10 @@ export default function LocationFooter() {
                     Phone / WhatsApp
                   </h3>
                   <a
-                    href="tel:+919876543210"
+                    href="tel:+918007170068"
                     className="text-white hover:text-[#C6FF00] text-base font-bold tracking-wide transition-colors"
                   >
-                    {GYM_INFO.phoneAlt}: {GYM_INFO.phoneDisplay}
+                    {GYM_INFO.phoneAlt} ({GYM_INFO.phoneDisplay})
                   </a>
                 </div>
               </div>
@@ -206,7 +206,7 @@ export default function LocationFooter() {
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#C6FF00] animate-pulse" />
                   <span className="text-xs font-bold uppercase tracking-wider text-white">
-                    Demo Plaza • Viman Nagar • Pune
+                    Sainik Nagar • Clover Park • Viman Nagar
                   </span>
                 </div>
                 <a
@@ -222,18 +222,18 @@ export default function LocationFooter() {
 
               <div className="relative flex-1 bg-[#050507]">
                 <iframe
-                  title="Demo Gym Viman Nagar Pune Map"
-                  src="https://www.google.com/maps?q=Viman+Nagar+Pune+Maharashtra+411014&output=embed"
+                  title="Integrity Gym Viman Nagar Pune Map"
+                  src="https://www.google.com/maps?q=Integrity+Gym+Sainik+Nagar+Clover+Park+Viman+Nagar+Pune+411014&output=embed"
                   className="w-full h-full min-h-[340px] border-0 grayscale contrast-125 invert-[0.9] hue-rotate-180 opacity-85"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />
                 <div className="absolute bottom-4 left-4 right-4 sm:right-auto sm:max-w-xs liquid-glass rounded-2xl p-4 shadow-2xl">
                   <p className="font-display text-sm font-bold uppercase text-[#C6FF00] mb-1">
-                    Landmark: Demo Plaza, Viman Nagar
+                    Landmark: Above Shri Krishna Hotel
                   </p>
                   <p className="text-xs text-zinc-200 leading-snug">
-                    2nd Floor, Demo Plaza, Viman Nagar, Pune 411014
+                    2nd Floor, Sainik Nagar, Clover Park, Viman Nagar, Pune 411014
                   </p>
                 </div>
               </div>
@@ -249,14 +249,14 @@ export default function LocationFooter() {
               <Dumbbell className="w-2.5 h-2.5 absolute stroke-[2.5]" />
             </div>
             <span className="font-display uppercase tracking-wider text-white font-bold">
-              DEMO GYM
+              INTEGRITY GYM
             </span>
             <span>• Viman Nagar, Pune</span>
-            <span className="px-2.5 py-0.5 rounded-full liquid-glass-nested text-[10px] font-bold uppercase tracking-wider text-[#C6FF00]">
-              Live Demo Template
+            <span className="px-3 py-1 rounded-full liquid-glass-nested text-[10px] font-bold uppercase tracking-wider text-[#C6FF00]">
+              Concept Demo — Built for Integrity Gym
             </span>
           </div>
-          <p>© 2026 Demo Gym. All rights reserved.</p>
+          <p>© 2026 Integrity Gym. All rights reserved.</p>
         </div>
       </div>
     </footer>

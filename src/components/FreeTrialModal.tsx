@@ -65,7 +65,7 @@ export default function FreeTrialModal({
   };
 
   const whatsappText = encodeURIComponent(
-    `Hi Demo Gym! I'd like to claim my 1-Day Free Trial Pass:\n• Name: ${name}\n• Phone: ${phone}\n• Preferred Slot: ${timeSlot}\n• Goal: ${goal}\n\nSee you at 2nd Floor, Demo Plaza, Viman Nagar!`
+    `Hi Integrity Gym! I'd like to claim my 1-Day Free Trial Pass:\n• Name: ${name}\n• Phone: ${phone}\n• Preferred Slot: ${timeSlot}\n• Goal: ${goal}\n\nSee you at 2nd Floor, above Shri Krishna Hotel!`
   );
 
   return (
@@ -97,7 +97,7 @@ export default function FreeTrialModal({
                 Free Pass Reserved!
               </h3>
               <p className="text-sm text-zinc-200 leading-relaxed">
-                Welcome to Demo Gym,{" "}
+                Welcome to Integrity Gym,{" "}
                 <span className="text-white font-semibold">{name}</span>! Your{" "}
                 <span className="text-[#C6FF00] font-semibold">1-Day Free Pass</span>{" "}
                 for <span className="text-white font-semibold">{timeSlot}</span> is
@@ -110,8 +110,8 @@ export default function FreeTrialModal({
                 <strong className="text-white">Goal:</strong> {goal}
               </p>
               <p>
-                <strong className="text-white">Location:</strong> 2nd Floor, Demo
-                Plaza, Viman Nagar
+                <strong className="text-white">Location:</strong> 2nd Floor, above
+                Shri Krishna Hotel, Viman Nagar
               </p>
             </div>
 

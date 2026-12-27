@@ -9,8 +9,8 @@ interface NavbarProps {
 
 const NAV_LINKS = [
   { label: "Programs", href: "#programs" },
-  { label: "Transformations", href: "#transformations" },
   { label: "Calculators", href: "#calculators" },
+  { label: "Plans", href: "#pricing" },
   { label: "Reviews", href: "#reviews" },
   { label: "Contact", href: "#contact" },
 ];
@@ -109,7 +109,7 @@ export default function Navbar({ onOpenTrial }: NavbarProps) {
           href="#"
           onClick={() => setActiveHref(null)}
           className="flex items-center gap-2.5 group focus:outline-none"
-          aria-label="Demo Gym Home"
+          aria-label="Integrity Gym Home"
         >
           <div className="relative flex items-center justify-center w-9 h-9 bg-[#C6FF00] text-black rounded-full liquid-pill-btn group-hover:scale-105 transition-transform">
             <Shield className="w-5 h-5 stroke-[2.2]" />
@@ -117,10 +117,10 @@ export default function Navbar({ onOpenTrial }: NavbarProps) {
           </div>
           <div className="flex flex-col leading-none">
             <span className="font-display text-lg sm:text-xl font-bold tracking-wider uppercase text-white">
-              DEMO <span className="text-[#C6FF00]">GYM</span>
+              INTEGRITY <span className="text-[#C6FF00]">GYM</span>
             </span>
             <span className="text-[9px] tracking-[0.2em] uppercase text-zinc-400 font-medium">
-              Live Demo Template
+              Viman Nagar • Pune
             </span>
           </div>
         </a>

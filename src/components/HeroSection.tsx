@@ -15,7 +15,7 @@ export default function HeroSection({ onOpenTrial }: HeroSectionProps) {
       <div className="absolute inset-0 z-0">
         <Image
           src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=85"
-          alt="Demo Gym Viman Nagar Strength Floor"
+          alt="Integrity Gym Viman Nagar Strength Floor"
           fill
           priority
           className="object-cover object-center opacity-35 scale-105"
@@ -43,8 +43,8 @@ export default function HeroSection({ onOpenTrial }: HeroSectionProps) {
           {/* Subheadline */}
           <p className="text-base sm:text-xl text-zinc-300 leading-relaxed max-w-2xl mb-9">
             Premium strength training, certified personal coaches, and a high-energy
-            community right at{" "}
-            <span className="text-white font-semibold">Demo Plaza, Viman Nagar</span>.
+            community right above{" "}
+            <span className="text-white font-semibold">Shri Krishna Hotel</span>.
           </p>
 
           {/* Dual Glossy Pill CTAs */}
@@ -59,7 +59,7 @@ export default function HeroSection({ onOpenTrial }: HeroSectionProps) {
 
             <a
               href={`${GYM_INFO.whatsappUrl}?text=${encodeURIComponent(
-                "Hi Demo Gym! I'd like to know more about membership & a free trial in Viman Nagar."
+                "Hi Integrity Gym! I'd like to know more about membership & a free trial in Viman Nagar."
               )}`}
               target="_blank"
               rel="noopener noreferrer"
@@ -105,7 +105,7 @@ export default function HeroSection({ onOpenTrial }: HeroSectionProps) {
                   6 AM – 10 PM Mon–Sat
                 </p>
                 <p className="text-xs text-zinc-300 flex items-center gap-1">
-                  <MapPin className="w-3 h-3 text-[#C6FF00]" /> Viman Nagar
+                  <MapPin className="w-3 h-3 text-[#C6FF00]" /> Clover Park
                 </p>
               </div>
             </div>

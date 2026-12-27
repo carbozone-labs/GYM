@@ -61,7 +61,7 @@ export default function CalculatorSection() {
   }, [heightCm, weightKg, age, goal]);
 
   const whatsappMessage = encodeURIComponent(
-    `Hi Demo Gym! I used your website calculator:\n• Height: ${heightCm} cm | Weight: ${weightKg} kg | Age: ${age}\n• Goal: ${goal}\n• Estimated BMI: ${results.bmi} (${results.bmiCategory})\n• Daily Target: ${results.targetCalories} kcal & ${results.proteinGrams}g protein\n\nPlease send me a custom workout plan & free trial details!`
+    `Hi Integrity Gym! I used your website calculator:\n• Height: ${heightCm} cm | Weight: ${weightKg} kg | Age: ${age}\n• Goal: ${goal}\n• Estimated BMI: ${results.bmi} (${results.bmiCategory})\n• Daily Target: ${results.targetCalories} kcal & ${results.proteinGrams}g protein\n\nPlease send me a custom workout plan & free trial details!`
   );
 
   return (

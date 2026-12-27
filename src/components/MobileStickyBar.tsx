@@ -20,7 +20,7 @@ export default function MobileStickyBar({ onOpenTrial }: MobileStickyBarProps) {
 
       <a
         href={`${GYM_INFO.whatsappUrl}?text=${encodeURIComponent(
-          "Hi Demo Gym! I'd like to book a free trial in Viman Nagar."
+          "Hi Integrity Gym! I'd like to book a free trial in Viman Nagar."
         )}`}
         target="_blank"
         rel="noopener noreferrer"

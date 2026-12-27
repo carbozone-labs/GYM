@@ -1,4 +1,4 @@
-name: Deploy Demo Gym to GitHub Pages
+name: Deploy Integrity Gym to GitHub Pages
 
 on:
   push:

@@ -42,7 +42,7 @@ export default function ProgramsSection({ onOpenTrial }: ProgramsSectionProps) {
               </h2>
             </div>
             <p className="text-zinc-300 max-w-md text-sm sm:text-base">
-              Six specialized training zones under one roof in Viman Nagar, equipped
+              Six specialized training zones under one roof in Sainik Nagar, equipped
               for beginners, athletes, and busy Viman Nagar professionals.
             </p>
           </div>

@@ -45,7 +45,7 @@ export default function TransformationsSection({
                 <div className="relative h-64 w-full overflow-hidden">
                   <Image
                     src={item.image}
-                    alt={`${item.name} transformation at Demo Gym`}
+                    alt={`${item.name} transformation at Integrity Gym`}
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover object-top group-hover:scale-105 transition-transform duration-500"

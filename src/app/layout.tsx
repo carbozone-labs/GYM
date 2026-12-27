@@ -15,9 +15,9 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Demo Gym | Viman Nagar's Premier Strength & Fitness Studio",
+  title: "Integrity Gym | Viman Nagar's Premier Strength & Fitness Hub",
   description:
-    "Forge your strongest self at Demo Gym in Viman Nagar, Pune (Demo Plaza). 4.9★ Google rated (508+ reviews). Book your 1-day free pass today.",
+    "Concept Demo — Built for Integrity Gym in Viman Nagar, Pune (above Shri Krishna Hotel). 4.9★ Google rated (508+ reviews). Book your 1-day free pass today.",
 };
 
 export default function RootLayout({
