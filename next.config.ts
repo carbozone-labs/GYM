@@ -2,7 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: "/GYM",
+  basePath: "/NAYA-REPO-NAME",
+  assetPrefix: "/NAYA-REPO-NAME/",
   images: {
     unoptimized: true,
     remotePatterns: [
